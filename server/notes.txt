@@ -2,3 +2,16 @@ client-->http request/response --->nodejs server
 
 
 protocol -- ip address /portnumber
+
+
+api-application programming interface
+
+roshnitravel.com----->indigo
+--------------------->aksara
+---------------------->airindia
+
+
+structure------communicate----------indigo data
+
+roshnitravel-----(application programming interface)---------indigo--seats availability--time--date---
+              roshnitravel--------------indigo.com(indigo.com/flight details)
