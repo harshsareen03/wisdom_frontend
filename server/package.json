@@ -5,10 +5,11 @@
     "npm": "^11.21.3"
   },
   "scripts": {
-    "start": "node server_one.js",
-    "dev": "nodemon server_one.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "mongoose": "^9.14.2"
   }
 }

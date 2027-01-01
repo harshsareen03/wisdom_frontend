@@ -1,4 +1,5 @@
-const http=require('http');
+const express=require('express');
+const student=require('./student');
 
 const server=http.createServer((req,res)=>{
     // res.writeHead(200,{'Content-Type':'text/plain'});
@@ -22,6 +23,8 @@ const server=http.createServer((req,res)=>{
         res.end('<h1>404 Not Found</h1>');
     }
 });
+
+
 
 server.listen(3000,()=>{
     console.log('Server running at http://localhost:3000/');
